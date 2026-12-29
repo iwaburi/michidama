@@ -1,0 +1,1 @@
+import{u as e}from"./index-DV7UkNyz.js";const r=""+new URL("walks-Ehqy2hgx.walkpigment",import.meta.url).href;async function a(){const t=await fetch(r);if(!t.ok)throw new Error(`guest ${t.status}`);return e(new File([await t.blob()],"guest.walkpigment"))}export{a as visit};
